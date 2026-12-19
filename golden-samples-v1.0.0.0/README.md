@@ -1,4 +1,4 @@
-# Golden samples 1.0.0.0
+# Prebuilt Atlas Image Caches 1.0.0.0
 
 Choose one ZIP per body. The three Moon packages are alternatives. Start with **Medium** for 16K imagery, choose **Low** for a smaller download, or use **High** for finer terrain. Elevation resolution is in pixels per degree (ppd).
 

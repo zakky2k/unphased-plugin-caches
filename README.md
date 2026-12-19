@@ -2,7 +2,7 @@
 
 Prepared planetary and lunar image caches for **Unphased Nights** in N.I.N.A. Each cache release describes its layers, download size, required plugin version, and data credits.
 
-## Golden samples 1.0.0.0
+## Prebuilt Atlas Image Caches 1.0.0.0
 
 [Choose from 13 downloads for 11 bodies](golden-samples-v1.0.0.0/README.md) · [Checksums](golden-samples-v1.0.0.0/SHA256SUMS.txt) · [Data credits](golden-samples-v1.0.0.0/SOURCES.md)
 
